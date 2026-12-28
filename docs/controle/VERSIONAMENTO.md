@@ -1,5 +1,9 @@
 # Controle de versões — Foodbridge-Frontend-React
 
+## v1.2.1 — desenvolvimento sem o antigo servidor (28/12/2026)
+
+O guia de execução passa a destacar a API de desenvolvimento e o caminho relativo do cadastro. A verificação HTTP do Nginx ficou registrada como evidência histórica.
+
 ## v1.2.0 — documentação completa da interface e inventário rastreado (13/11/2026)
 
 Atualização de documentação após a homologação do [deploy automático web #43465805656](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/runs/43465805656), publicado por push na main após testes, build, backup, validação de Nginx e HTTP 200. A configuração anterior de flags manuais permanece nos documentos antigos apenas como histórico.

@@ -1,5 +1,7 @@
 # FoodBridge — frontend React
 
+> A instalação na Oracle foi encerrada. Para executar a interface, use uma API local e confira o proxy de `/usuarios` no cadastro. Os testes de sessão rodam sem o servidor da aplicação.
+
 [![CI Web](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/workflows/ci.yml/badge.svg)](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/workflows/ci.yml)
 [![Deploy Oracle](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/workflows/deploy.yml/badge.svg)](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/workflows/deploy.yml)
 
@@ -13,9 +15,9 @@ Interface web do FoodBridge, plataforma de redistribuição de alimentos entre o
 - Sessão JWT com transição TEMP → ACCESS, `AuthContext`, guards de navegação e interceptor Axios.
 - Formulários de doação e voluntário, filtros de alimentos, consulta de CEP com ViaCEP, indicadores públicos e aprovações institucionais.
 - Teste automatizado de sessão, lint e build de produção.
-- **Deploy automático do site na Oracle** após push de código na `main`; envio SSH com host key pinada, backup do `dist`, rollback e validação HTTP 200 do Nginx.
+- O [workflow de publicação](.github/workflows/deploy.yml) ainda possui um gatilho por alteração de código na `main`. Revise a configuração do destino antes de reutilizá-lo.
 
-**Deploy automático real:** [run #43465805656 — SUCCESS](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/runs/43465805656), com Nginx local e externo HTTP 200. [Deploy automático da API](https://github.com/DanieldeAlmeida2024/FoodBridge-API-Kotlin/actions/runs/43465999269) também homologado.
+O [registro 43465805656](https://github.com/DanieldeAlmeida2024/Foodbridge-Frontend-React/actions/runs/43465805656) documenta o HTTP 200 do Nginx durante a implantação anterior.
 
 ## Documentação e portfólio
 
